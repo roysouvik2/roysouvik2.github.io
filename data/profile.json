@@ -1,0 +1,239 @@
+{
+  "updated": "December 28, 2026",
+  "email": "souvik.roy@uta.edu",
+  "phone": "+1 (817) 272-5748",
+  "office": "SEIR 219",
+  "portrait": "souvik_mod.jpg",
+  "people": [
+    [
+      "Amanda Patrick",
+      "RTG postdoctoral fellow",
+      "Sep 2025–present",
+      ""
+    ],
+    [
+      "Erika Gallo",
+      "RTG postdoctoral fellow",
+      "Sep 2024–present",
+      ""
+    ],
+    [
+      "Olusola Dehinsilu",
+      "Ph.D. student",
+      "Apr 2023–present",
+      "Stochastic frameworks in esophageal cancer modeling and control"
+    ],
+    [
+      "Elizabeth Rubio",
+      "Ph.D. student",
+      "May 2024–present",
+      "Stochastic frameworks in cancer modeling and control"
+    ],
+    [
+      "Emma Slack",
+      "Ph.D. student",
+      "May 2025–present",
+      "Mathematical models for sleep-induced metabolic dysregulation"
+    ],
+    [
+      "Daniela Cruz",
+      "Ph.D. student",
+      "Sep 2026–present",
+      "Inverse problems in photoacoustic tomography"
+    ],
+    [
+      "Ayaan Hashwani",
+      "Undergraduate researcher",
+      "Sep 2026–present",
+      ""
+    ],
+    [
+      "Ravi Raythattha",
+      "Undergraduate researcher",
+      "Sep 2025–present",
+      ""
+    ],
+    [
+      "Ephraim Shirey",
+      "Undergraduate researcher",
+      "Sep 2024–present",
+      ""
+    ],
+    [
+      "Madhu Gupta",
+      "Ph.D. alum",
+      "2022",
+      "Postdoctoral fellow, George Mason University"
+    ],
+    [
+      "Hussein Said Ed Duweh",
+      "Ph.D. alum",
+      "2023",
+      "Head of Planning and Project Estimation Department, Air Control Service Co., Inc."
+    ],
+    [
+      "Asma Ali-Alghamdi",
+      "Ph.D. alum",
+      "2024",
+      "Assistant Professor, University of Tabuk"
+    ],
+    [
+      "Mesfer Alajmi",
+      "Ph.D. alum",
+      "2024",
+      "Assistant Professor, Najran University"
+    ],
+    [
+      "Naif Abu Qarnayn",
+      "Ph.D. alum",
+      "2025",
+      "Assistant Professor, Majmaah University"
+    ],
+    [
+      "Ibrahem Alshaoosh",
+      "Ph.D. alum",
+      "2026",
+      "Assistant Professor, University of Tabuk"
+    ],
+    [
+      "John Montalbo",
+      "Ph.D. alum (co-supervised)",
+      "2020",
+      "Data Analyst, Tarrant County HIV Administrative Agency"
+    ],
+    [
+      "Rohit Kumar Mishra",
+      "Former postdoctoral fellow",
+      "2019–2020",
+      ""
+    ],
+    [
+      "Jan Bartsch",
+      "M.S. alum (co-supervised)",
+      "2018",
+      "Ph.D. student, University of Würzburg (position after M.S.)"
+    ],
+    [
+      "Lasta Maharjan",
+      "Former undergraduate researcher",
+      "2022–2023",
+      ""
+    ],
+    [
+      "Zain Khan",
+      "Former undergraduate researcher",
+      "2022–2024",
+      ""
+    ],
+    [
+      "Achyuth Manoj",
+      "Former undergraduate researcher",
+      "2020–2022",
+      "Honors thesis"
+    ],
+    [
+      "Susanth Kakarla",
+      "Former undergraduate researcher",
+      "2020–2021",
+      ""
+    ],
+    [
+      "Juan Villegas",
+      "Former undergraduate researcher",
+      "2020–2021",
+      ""
+    ]
+  ],
+  "grants": [
+    [
+      "THECB",
+      "02459",
+      "MPI (with Yue Liao)",
+      400000,
+      "Aug 2025 – Jul 2027",
+      "Development of a stochastic machine learning framework for vascular function and cardiovascular disease risk classification in Black women using real-life data from wearable sensors",
+      "Active",
+      ""
+    ],
+    [
+      "NSF-DMS",
+      "2309491",
+      "PI (Co-PI: Suvra Pal)",
+      190000,
+      "Sep 2023 – Aug 2027",
+      "A new computational framework for superior image reconstruction in limited data quantitative photoacoustic tomography",
+      "Active",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2309491"
+    ],
+    [
+      "NSF-DMS",
+      "2230790",
+      "Co-PI (PI: Hristo Kojouharov)",
+      1099792,
+      "Sep 2023 – Aug 2028",
+      "RTG: Vertically integrated interdisciplinary training in mathematics for human health",
+      "Active",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2230790"
+    ],
+    [
+      "NSF-DMS",
+      "2212938",
+      "PI",
+      214766,
+      "Sep 2022 – Aug 2025",
+      "LEAPS-MPS: Stochastic frameworks for control of a class of aberrant signaling pathways in esophageal cancer",
+      "Completed",
+      "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2212938"
+    ],
+    [
+      "NIH-NIGMS",
+      "R15GM150091",
+      "Co-I (PI: Suvra Pal)",
+      452082,
+      "Jun 2023 – May 2026",
+      "Using machine learning to improve the predictive accuracy of disease cure",
+      "Completed",
+      "https://reporter.nih.gov/search/hraZIF-mfUiie58WDcMGJA/project-details/10654253"
+    ],
+    [
+      "UTA REP",
+      "2022-605",
+      "PI",
+      11500,
+      "Jun 2022 – Aug 2024",
+      "A U-Net based game-theoretic framework for superior reconstructions in quantitative photoacoustic tomography",
+      "Completed",
+      ""
+    ],
+    [
+      "UTA IRP",
+      "2021-772",
+      "PI (Co-PI: Zui Pan)",
+      20000,
+      "Sep 2021 – Dec 2022",
+      "A data-driven computational pharmacokinetic framework for EGFR-targeting therapy in esophageal cancer",
+      "Completed",
+      ""
+    ],
+    [
+      "NIH-NCI",
+      "R21CA242933",
+      "MPI (with Suvra Pal and Leili Shahriyari)",
+      386767,
+      "Sep 2019 – Aug 2022",
+      "Data-driven QSP software for personalized colon cancer treatment",
+      "Completed",
+      "https://reporter.nih.gov/search/AcuSvwUcv0C4uztNTjMYyQ/projects"
+    ],
+    [
+      "H.C. Ørsted COFUND",
+      "609405 / 713683",
+      "PI (offer declined)",
+      151210,
+      "Oct 2017 – Sep 2019",
+      "Optimization methods for hybrid inverse problems",
+      "Declined",
+      ""
+    ]
+  ]
+}

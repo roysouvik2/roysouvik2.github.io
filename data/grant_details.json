@@ -1,0 +1,90 @@
+{
+  "02459": {
+    "short": "Cardiovascular risk and wearable sensors",
+    "description": "Models vascular function and cardiovascular disease risk from longitudinal wearable-sensor data in Black women.",
+    "research": "health",
+    "papers": [
+      7
+    ],
+    "context": "Research on glucose, sleep and physiological dynamics."
+  },
+  "2309491": {
+    "short": "Quantitative photoacoustic tomography",
+    "description": "Develops computational approaches for reconstruction with limited acoustic measurements.",
+    "research": "imaging",
+    "papers": [
+      4,
+      11,
+      18
+    ],
+    "context": "Recent mathematical and computational work in photoacoustic imaging and quantum-assisted elliptic coefficient inversion. The Quantum Science and Technology manuscript acknowledges NSF-DMS award 2309491.",
+    "publication_ids": [
+      "submitted-manuscripts-1"
+    ]
+  },
+  "2230790": {
+    "short": "Mathematics for human health (RTG)",
+    "description": "Supports vertically integrated interdisciplinary research training in mathematics for human health.",
+    "research": "health",
+    "papers": [
+      2,
+      12,
+      13,
+      14
+    ],
+    "context": "Representative collaborative research in mathematical biology and human health."
+  },
+  "2212938": {
+    "short": "Stochastic control in esophageal cancer",
+    "description": "Develops stochastic modeling and control frameworks for aberrant signaling pathways.",
+    "research": "oncology",
+    "papers": [
+      1,
+      8,
+      15,
+      21
+    ],
+    "context": "Research on signaling dynamics, stochastic control and treatment modeling."
+  },
+  "R15GM150091": {
+    "short": "Machine learning for disease cure prediction",
+    "description": "Studies computational and statistical methods for improved estimation of disease cure.",
+    "research": "learning",
+    "papers": [
+      6,
+      9,
+      26
+    ],
+    "context": "Research on cure-model parameter estimation."
+  },
+  "2022-605": {
+    "short": "Game-theoretic photoacoustic reconstruction",
+    "description": "Explores neural-network-assisted and game-theoretic inversion frameworks in quantitative photoacoustic imaging.",
+    "research": "imaging",
+    "papers": [
+      11,
+      18
+    ],
+    "context": "Related work in limited-data and quantitative photoacoustic tomography."
+  },
+  "2021-772": {
+    "short": "EGFR-targeted therapy",
+    "description": "Develops computational pharmacokinetic models for targeted therapies in esophageal cancer.",
+    "research": "oncology",
+    "papers": [
+      8,
+      21,
+      30
+    ],
+    "context": "Related models of signaling and therapeutic control."
+  },
+  "R21CA242933": {
+    "short": "Personalized colon cancer treatment",
+    "description": "Develops data-driven quantitative systems pharmacology methods and software for colon cancer.",
+    "research": "oncology",
+    "papers": [
+      29
+    ],
+    "context": "Related mathematical research on personalized therapy."
+  }
+}

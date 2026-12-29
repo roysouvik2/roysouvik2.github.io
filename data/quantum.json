@@ -1,0 +1,89 @@
+{
+  "intro": "We investigate how quantum computational techniques can complement the mathematical foundations of inverse problems and scientific computing. Our current work focuses on adjoint-state methods for PDE coefficient recovery, energy-based preconditioning, and the integration of reservoir computing with quantum-assisted numerical workflows.",
+  "projects": [
+    {
+      "publication_id": "submitted-manuscripts-1",
+      "short_title": "Energy-preconditioned quantum adjoint methods",
+      "description": "A reference-energy transformation simultaneously controls the condition number of the elliptic stiffness matrix and the normalization of coefficient-sensitivity operators, independently of mesh refinement. Reduced gradients are evaluated through cross-state quantum matrix elements and solution norms, avoiding full-state tomography. The work establishes the mathematical and computational conditions for favorable spatial scaling in quantum-assisted inversion.",
+      "topics": [
+        "Elliptic PDE coefficient inversion",
+        "Mesh-independent conditioning",
+        "Tomography-free gradient estimation",
+        "Quantum linear-system algorithms"
+      ],
+      "art": 6
+    },
+    {
+      "publication_id": "submitted-manuscripts-2",
+      "short_title": "Reservoir-accelerated quantum adjoint methods",
+      "description": "This direction explores the integration of reservoir computing with quantum-assisted adjoint methods for time-dependent PDE inverse problems. Its focus is on representing dynamical information efficiently within a mathematical framework for parameter estimation and optimization.",
+      "topics": [
+        "Time-dependent PDEs",
+        "Reservoir computing",
+        "Hybrid quantum–classical methods"
+      ],
+      "art": 2
+    }
+  ],
+  "directions": [
+    [
+      "Mathematical structure",
+      "Study how energy norms, operator structure, discretization and conditioning affect quantum-assisted numerical formulations."
+    ],
+    [
+      "Hybrid computational algorithms",
+      "Investigate the roles of classical PDE solvers, quantum computational subroutines and data-driven surrogates within adjoint-based inversion."
+    ],
+    [
+      "Accuracy and computational assessment",
+      "Assess reconstruction accuracy, stability, resource requirements and the cost of data encoding and measurement, with comparisons against classical computational baselines."
+    ]
+  ],
+  "workflow": [
+    [
+      "Forward PDE",
+      "Model the response to unknown coefficients."
+    ],
+    [
+      "Data misfit",
+      "Compare predictions with observations."
+    ],
+    [
+      "Adjoint equation",
+      "Recover sensitivity information."
+    ],
+    [
+      "Quantum-assisted computation",
+      "Investigate structured numerical subproblems and preconditioning."
+    ],
+    [
+      "Coefficient update",
+      "Use sensitivity information in the inversion algorithm."
+    ]
+  ],
+  "advantage": {
+    "journal": "Quantum Science and Technology",
+    "status": "Provisionally accepted",
+    "title": "Energy-preconditioned quantum adjoint-state methods for elliptic coefficient inverse problems",
+    "summary": "The framework establishes a mathematical route to quantum advantage in elliptic coefficient inversion: mesh-independent conditioning and sensitivity normalization, coupled with tomography-free gradient readout, enable favorable quantum-query scaling under explicit access and measurement assumptions.",
+    "comparison": [
+      {
+        "label": "Spectral condition number",
+        "raw": "5.54 × 10⁵",
+        "scaled": "1.625",
+        "detail": "Conditioning improvement of approximately 3.41 × 10⁵-fold."
+      },
+      {
+        "label": "Maximum sensitivity-operator norm",
+        "raw": "4.18 × 10⁶",
+        "scaled": "≈ 1",
+        "detail": "Mesh-independent observable normalization after the energy transformation."
+      }
+    ],
+    "n": 1023,
+    "theory": "For the one-dimensional conservative elliptic model with uniformly positive, bounded coefficients (fixed coefficient contrast), the raw condition number and maximum coefficient-sensitivity norm grow as O(N²), whereas both transformed quantities remain O(1). Spectral equivalence extends the algebraic bounds to coercive conforming finite-element discretizations.",
+    "query": "Under the specified coherent-access, block-encoding, state-preparation, uniform norm/success-amplitude and cost-dominance assumptions, the simplified pre-termination per-iteration coherent query bound is Õ(m polylog(N)/(δ εg)). Here N is the spatial dimension, m the number of coefficient parameters, δ the noise level and εg the target componentwise gradient accuracy. The final certified discrepancy decision and any additional line-search costs must also be accounted for.",
+    "verification": "The numerical experiments test spectral scaling, gradient equivalence, reconstruction robustness and finite-shot Qiskit readout using classically prepared states. The demonstrated improvements concern operator conditioning and sensitivity normalization; the query bound is conditional. The study includes an O(N) classical tridiagonal-solver baseline and does not establish an end-to-end wall-clock or hardware speedup.",
+    "funding": "NSF-DMS award 2309491"
+  }
+}

@@ -1,0 +1,245 @@
+[
+  {
+    "sort": "2027-01",
+    "date": "January 2027",
+    "type": "Scheduled talk",
+    "title": "Joint Mathematics Meetings",
+    "description": "A dynamical systems framework for personalized cardiovascular risk and intervention from longitudinal wearable data.",
+    "url": "Conference.html",
+    "art": 4
+  },
+  {
+    "sort": "2026-11",
+    "date": "November 2026",
+    "type": "Invited talk",
+    "title": "SIAM Conference on Imaging Science",
+    "description": "Damped acoustic wave pressure recovery in photoacoustic tomography.",
+    "url": "Conference.html",
+    "art": 0
+  },
+  {
+    "sort": "2026-10",
+    "date": "October 2026",
+    "type": "Invited talk",
+    "title": "SIAM Texas–Louisiana Sectional Meeting",
+    "description": "Neural network-guided optimization frameworks for photoacoustic tomography.",
+    "url": "Conference.html",
+    "art": 2
+  },
+  {
+    "sort": "2026-09",
+    "date": "September 2026",
+    "type": "Research group",
+    "title": "Daniela Cruz joins doctoral research",
+    "description": "Research direction: inverse problems in photoacoustic tomography.",
+    "url": "People.html",
+    "art": 0
+  },
+  {
+    "sort": "2026-09",
+    "date": "September 2026",
+    "type": "Academic service",
+    "title": "College of Science Faculty Advisory Council",
+    "description": "Appointment as a member of the College of Science Faculty Advisory Council.",
+    "url": "Conference.html",
+    "art": null
+  },
+  {
+    "sort": "2026-08-10",
+    "date": "August 10, 2026",
+    "type": "Media coverage",
+    "title": "Melanoma treatment mystery gets new answers",
+    "description": "UTA highlights mathematical research on melanoma treatment scheduling.",
+    "url": "https://www.uta.edu/news/news-releases/2026/08/10/melanoma-treatment-mystery-gets-new-answers",
+    "art": 1
+  },
+  {
+    "sort": "2026-05",
+    "date": "May 2026",
+    "type": "Research group",
+    "title": "Ibrahem Alshaoosh completes his Ph.D.",
+    "description": "Dissertation research on signal denoising and cardiovascular risk prediction; initial placement as Assistant Professor at the University of Tabuk.",
+    "url": "People.html",
+    "art": 4
+  },
+  {
+    "sort": "2025-09",
+    "date": "September 2025",
+    "type": "Research group",
+    "title": "Amanda Patrick joins as an RTG postdoctoral fellow",
+    "description": "Research Training Group in mathematics for human health at UTA.",
+    "url": "People.html",
+    "art": null
+  },
+  {
+    "sort": "2025-08",
+    "date": "August 2025",
+    "type": "Funding",
+    "title": "New THECB cardiovascular research award",
+    "description": "A $400,000 multi-PI project on vascular function and cardiovascular risk classification using wearable sensor data.",
+    "url": "Grants.html#grant-02459",
+    "art": 4
+  },
+  {
+    "sort": "2025-05",
+    "date": "May 2025",
+    "type": "Research group",
+    "title": "Naif Abu Qarnayn completes his Ph.D.",
+    "description": "Dissertation on optimal control problems with linear and nonlinear damped viscous wave equations.",
+    "url": "People.html",
+    "art": 0
+  },
+  {
+    "sort": "2024-09",
+    "date": "September 2024",
+    "type": "Career",
+    "title": "Promotion to Associate Professor",
+    "description": "Appointed Associate Professor of Mathematics at UTA.",
+    "url": "CV.html",
+    "art": null
+  },
+  {
+    "sort": "2024-09",
+    "date": "September 2024",
+    "type": "Research group",
+    "title": "Erika Gallo joins as an RTG postdoctoral fellow",
+    "description": "Research Training Group in mathematics for human health at UTA.",
+    "url": "People.html",
+    "art": null
+  },
+  {
+    "sort": "2024-05",
+    "date": "May 2024",
+    "type": "Award",
+    "title": "College of Science Outstanding Teaching Award",
+    "description": "Recognition for excellence in teaching at UTA.",
+    "url": "Teaching.html",
+    "art": null
+  },
+  {
+    "sort": "2024-05",
+    "date": "May 2024",
+    "type": "Research group",
+    "title": "Asma Ali-Alghamdi and Mesfer Alajmi complete their Ph.D.s",
+    "description": "Doctoral research in mathematical oncology, epidemiology and optimal control.",
+    "url": "People.html",
+    "art": 1
+  },
+  {
+    "sort": "2023-09",
+    "date": "September 2023",
+    "type": "Funding",
+    "title": "Two NSF awards begin",
+    "description": "Quantitative photoacoustic tomography (PI) and Research Training Group in mathematics for human health (Co-PI).",
+    "url": "Grants.html",
+    "art": 0
+  },
+  {
+    "sort": "2023-08-29",
+    "date": "August 29, 2023",
+    "type": "Media coverage",
+    "title": "New imaging technique could provide clearer images for oncologists",
+    "description": "UTA reports on the quantitative photoacoustic tomography research program.",
+    "url": "https://www.uta.edu/academics/schools-colleges/science/news/2023/08/29/cos-new-imaging-technique-could-provide-clearer-images-for-oncologists",
+    "art": 0
+  },
+  {
+    "sort": "2023-08",
+    "date": "August 2023",
+    "type": "Research group",
+    "title": "Hussein Said Ed Duweh completes his Ph.D.",
+    "description": "Doctoral research in optimal control and prostate cancer.",
+    "url": "People.html",
+    "art": 1
+  },
+  {
+    "sort": "2023-06",
+    "date": "June 2023",
+    "type": "Funding",
+    "title": "NIH/NIGMS disease cure prediction project begins",
+    "description": "A collaborative project on machine learning for predictive accuracy of disease cure.",
+    "url": "Grants.html#grant-R15GM150091",
+    "art": 2
+  },
+  {
+    "sort": "2023-02",
+    "date": "February 2023",
+    "type": "Award",
+    "title": "Top Cited Article recognition",
+    "description": "Statistica Neerlandica recognition for 2021–2022.",
+    "url": "Grants.html#honors",
+    "art": null
+  },
+  {
+    "sort": "2022-10-24",
+    "date": "October 24, 2022",
+    "type": "Media coverage",
+    "title": "Mathematical models for esophageal cancer",
+    "description": "UTA news release on research into esophageal cancer treatment.",
+    "url": "https://www.uta.edu/news/news-releases/2022/10/24/to-treat-esophageal-cancer-professor-turns-to-mathematical-models",
+    "art": 1
+  },
+  {
+    "sort": "2022-09",
+    "date": "September 2022",
+    "type": "Funding",
+    "title": "NSF LEAPS-MPS award begins",
+    "description": "Stochastic frameworks for control of aberrant signaling pathways in esophageal cancer.",
+    "url": "Grants.html#grant-2212938",
+    "art": 1
+  },
+  {
+    "sort": "2022-08",
+    "date": "August 2022",
+    "type": "Research group",
+    "title": "Madhu Gupta completes her Ph.D.",
+    "description": "Dissertation spanning sparse hybrid imaging, numerical methods and stochastic esophageal cancer models.",
+    "url": "People.html",
+    "art": 0
+  },
+  {
+    "sort": "2022-02",
+    "date": "February 2022",
+    "type": "Award",
+    "title": "Best Paper Presentation",
+    "description": "Applied Mathematics Track, International Conference on Emerging Trends in Mathematical Sciences and Computing.",
+    "url": "Grants.html#honors",
+    "art": null
+  },
+  {
+    "sort": "2021-09",
+    "date": "September 2021",
+    "type": "Funding",
+    "title": "UTA interdisciplinary research project begins",
+    "description": "Data-driven computational pharmacokinetics for EGFR-targeting therapy in esophageal cancer.",
+    "url": "Grants.html#grant-2021-772",
+    "art": 1
+  },
+  {
+    "sort": "2019-09",
+    "date": "September 2019",
+    "type": "Funding",
+    "title": "NIH/NCI personalized colon cancer project begins",
+    "description": "Multi-PI project on data-driven quantitative systems pharmacology software.",
+    "url": "Grants.html#grant-R21CA242933",
+    "art": 1
+  },
+  {
+    "sort": "2018-08",
+    "date": "August 2018",
+    "type": "Career",
+    "title": "Joins UTA as Assistant Professor",
+    "description": "Department of Mathematics.",
+    "url": "CV.html",
+    "art": null
+  },
+  {
+    "sort": "2026-12-28",
+    "date": "December 2026",
+    "type": "Publication milestone",
+    "title": "Quantum adjoint-state paper provisionally accepted in Quantum Science and Technology",
+    "description": "Energy-preconditioned quantum adjoint-state methods for elliptic coefficient inverse problems establishes mesh-independent operator bounds and tomography-free gradient readout, providing a conditional route to favorable quantum-query complexity.",
+    "url": "Research.html#quantum-advantage",
+    "art": 6
+  }
+]
