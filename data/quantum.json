@@ -63,7 +63,7 @@
   ],
   "advantage": {
     "journal": "Quantum Science and Technology",
-    "status": "Provisionally accepted",
+    "status": "Accepted",
     "title": "Energy-preconditioned quantum adjoint-state methods for elliptic coefficient inverse problems",
     "summary": "The framework establishes a mathematical route to quantum advantage in elliptic coefficient inversion: mesh-independent conditioning and sensitivity normalization, coupled with tomography-free gradient readout, enable favorable quantum-query scaling under explicit access and measurement assumptions.",
     "comparison": [

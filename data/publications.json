@@ -1,10 +1,10 @@
 [
   {
     "id": "submitted-manuscripts-1",
-    "citation": "Souvik Roy. Energy-preconditioned quantum adjoint-state methods for elliptic coefficient inverse problems, Quantum Science and Technology (provisionally accepted), 2026.",
+    "citation": "Souvik Roy. Energy-preconditioned quantum adjoint-state methods for elliptic coefficient inverse problems, Quantum Science and Technology (accepted), 2026.",
     "year": "2026",
-    "category": "Provisionally accepted manuscripts",
-    "status": "Provisionally accepted",
+    "category": "Journal articles",
+    "status": "Accepted",
     "tags": [
       "Imaging and inverse problems",
       "Quantum computing"
@@ -13,10 +13,10 @@
   },
   {
     "id": "journal-articles-1",
-    "citation": "Asma Alghamdi and Souvik Roy. A degenerate Fokker-Planck stochastic modeling and simulation of the signaling pathways in esophageal cancer, Mathematical Biosciences (to appear), 2026.",
+    "citation": "Asma Alghamdi and Souvik Roy. A degenerate Fokker-Planck stochastic modeling and simulation of the signaling pathways in esophageal cancer, Mathematical Biosciences, 402:109826, 2026.",
     "year": "2026",
     "category": "Journal articles",
-    "status": "To appear",
+    "status": "",
     "tags": [
       "Mathematical oncology",
       "Stochastic modeling and control"
@@ -25,15 +25,15 @@
   },
   {
     "id": "journal-articles-2",
-    "citation": "Souvik Roy, Naif Abu Qarnayn, Mesfer Alajmi, Asma Alghamdi, Ibrahem Alshaoosh, Shreshtha Chaturvedi, Olusola Dehinsilu, Rodina El-Adawy, Darsh Gandhi, DeAnna Patterson and Jordan Rodriguez. A Liouville dynamical modeling and control framework for esophageal cancer-induced immune response, Royal Society Open Science (to appear), 2026.",
+    "citation": "Souvik Roy, Naif Abu Qarnayn, Mesfer H. F. Alajmi, Asma Alghamdi, Ibrahem Alshaoosh, Shreshtha Chaturvedi, Olusola Dehinsilu, Rodina El-Adawy, Darsh Gandhi, DeAnna Patterson and Jordan Rodriguez. A Liouville dynamical modelling and control framework for oesophageal cancer-induced immune response, Royal Society Open Science, 13, 261866, 2026.",
     "year": "2026",
     "category": "Journal articles",
-    "status": "To appear",
+    "status": "",
     "tags": [
       "Mathematical oncology",
       "Stochastic modeling and control"
     ],
-    "url": ""
+    "url": "https://doi.org/10.1098/rsos.261866"
   },
   {
     "id": "journal-articles-3",

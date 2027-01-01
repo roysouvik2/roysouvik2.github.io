@@ -237,8 +237,8 @@
     "sort": "2026-12-28",
     "date": "December 2026",
     "type": "Publication milestone",
-    "title": "Quantum adjoint-state paper provisionally accepted in Quantum Science and Technology",
-    "description": "Energy-preconditioned quantum adjoint-state methods for elliptic coefficient inverse problems establishes mesh-independent operator bounds and tomography-free gradient readout, providing a conditional route to favorable quantum-query complexity.",
+    "title": "Quantum Science and Technology accepts paper on quantum adjoint-state methods",
+    "description": "The paper shows how energy preconditioning keeps operator bounds independent of mesh size and how to estimate gradients without reconstructing the full quantum state.",
     "url": "Research.html#quantum-advantage",
     "art": 6
   }
